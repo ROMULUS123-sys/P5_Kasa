@@ -10,7 +10,7 @@ function Banner({ title, cover, description}){
     return (
         <div className="banner">
             <img className="banner__img" src={cover} alt={description} />
-            <h1 className="banner__title" >{title}</h1>
+            {title && <h1 className="banner__title">{title}</h1>}
         </div>
     )
 }

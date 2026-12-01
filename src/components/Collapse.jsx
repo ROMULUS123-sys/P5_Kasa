@@ -4,12 +4,12 @@ import { useState } from "react";
 function Collapse({ title, text, img}) {
 
 //state
-const [close , setclose] = useState(true)
+const [close, setClose] = useState(true)
 
 //comportements
 
-const handlechange = () => {
-    setclose(!close)
+const handleChange = () => {
+    setClose(!close)
 }
 
 //affichage
@@ -17,7 +17,7 @@ const handlechange = () => {
     <div className={close ? "collapse" : "collapse collapse--open"}>
         <div className="collapse__visible">
             <h2 className="collapse__title">{title}</h2>
-            <button className="collapse__button" onClick={handlechange} ><img src={img} alt="icone de fleche vers le bas" /></button>
+            <button className="collapse__button" onClick={handleChange} aria-expanded={!close}><img src={img} alt={close ? `Ouvrir ${title}` : `Fermer ${title}`} /></button>
         </div>
         <div className="collapse__paragraphe">{text}</div>
     </div>
