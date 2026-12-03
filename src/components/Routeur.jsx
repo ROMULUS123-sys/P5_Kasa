@@ -1,6 +1,6 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import PageError from "./Error404.jsx"
-import Root from "./LayoutHF.jsx"
+import Layout from "./Layout.jsx"
 import Affichage from './Home.jsx'
 import AffichageAPropos from './APropos.jsx'
 import AffichageLogement from './FicheLogement.jsx'
@@ -9,23 +9,23 @@ const router = createBrowserRouter([
 
     {
         path: "/",
-        element: <Root><Affichage/></Root> 
+        element: <Layout><Affichage/></Layout> 
     },
     {
       path: "/Home",
-      element: <Root><Affichage/></Root>
+      element: <Layout><Affichage/></Layout>
     },
     {
       path: "/APropos",
-      element: <Root><AffichageAPropos/></Root>
+      element: <Layout><AffichageAPropos/></Layout>
     },
     {
       path: "/FicheLogement/:id",
-      element: <Root><AffichageLogement/></Root>
+      element: <Layout><AffichageLogement/></Layout>
     },
     {
         path: "*",
-        element: <Root><PageError/></Root>
+        element: <Layout><PageError/></Layout>
     }
 
 ])

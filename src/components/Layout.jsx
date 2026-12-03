@@ -3,7 +3,7 @@ import photoHeader from "../assets/logo_rouge_desktop.jpg"
 import photoFooter from "../assets/logo_noir_et_blanc_desktop.png"
 import '../styles/Layout.scss'
 
-function Root (props) {
+function Layout (props) {
     
 //state
 
@@ -28,4 +28,4 @@ function Root (props) {
   </>
 }
 
-export default Root 
+export default Layout
