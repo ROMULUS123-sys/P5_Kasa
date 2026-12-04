@@ -1,0 +1,17 @@
+@use "../../styles/breakpoints" as bp;
+
+.list-stars {
+    display: flex;
+
+    &__star {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+@include bp.mobile {
+    .list-stars__star {
+        width: 20px;
+        height: 20px;
+    }
+}
